@@ -1,0 +1,150 @@
+{
+ "videos": [
+  {
+   "id": "v1",
+   "s": "uploads/v1.mp4",
+   "p": "uploads/v1.jpg",
+   "c": "v"
+  },
+  {
+   "id": "v2",
+   "s": "uploads/v2.mp4",
+   "p": "uploads/v2.jpg",
+   "c": "v"
+  },
+  {
+   "id": "v3",
+   "s": "uploads/v3.mp4",
+   "p": "uploads/v3.jpg",
+   "c": "v"
+  },
+  {
+   "id": "v4",
+   "s": "uploads/v4.mp4",
+   "p": "uploads/v4.jpg",
+   "c": "v"
+  },
+  {
+   "id": "v5",
+   "s": "uploads/v5.mp4",
+   "p": "uploads/v5.jpg",
+   "c": "v"
+  },
+  {
+   "id": "v6",
+   "s": "uploads/v6.mp4",
+   "p": "uploads/v6.jpg",
+   "c": "v"
+  },
+  {
+   "id": "v7",
+   "s": "uploads/v7.mp4",
+   "p": "uploads/v7.jpg",
+   "c": "v"
+  },
+  {
+   "id": "v8",
+   "s": "uploads/v8.mp4",
+   "p": "uploads/v8.jpg",
+   "c": "v"
+  },
+  {
+   "id": "v9",
+   "s": "uploads/v9.mp4",
+   "p": "uploads/v9.jpg",
+   "c": "v"
+  },
+  {
+   "id": "v10",
+   "s": "uploads/v10.mp4",
+   "p": "uploads/v10.jpg",
+   "c": "v"
+  },
+  {
+   "id": "v11",
+   "s": "uploads/v11.mp4",
+   "p": "uploads/v11.jpg",
+   "c": "v"
+  }
+ ],
+ "posts": [
+  {
+   "id": "p1",
+   "c": "m",
+   "s": "uploads/p1.webp"
+  },
+  {
+   "id": "p2",
+   "c": "m",
+   "s": "uploads/p2.webp"
+  },
+  {
+   "id": "p3",
+   "c": "m",
+   "s": "uploads/p3.webp"
+  },
+  {
+   "id": "p4",
+   "c": "m",
+   "s": "uploads/p4.webp"
+  },
+  {
+   "id": "p5",
+   "c": "m",
+   "s": "uploads/p5.webp"
+  },
+  {
+   "id": "p6",
+   "c": "m",
+   "s": "uploads/p6.webp"
+  },
+  {
+   "id": "p7",
+   "c": "m",
+   "s": "uploads/p7.webp"
+  },
+  {
+   "id": "p8",
+   "c": "o",
+   "s": "uploads/p8.webp"
+  },
+  {
+   "id": "p9",
+   "c": "o",
+   "s": "uploads/p9.webp"
+  },
+  {
+   "id": "p10",
+   "c": "o",
+   "s": "uploads/p10.webp"
+  },
+  {
+   "id": "p11",
+   "c": "o",
+   "s": "uploads/p11.webp"
+  }
+ ],
+ "cats": [
+  {
+   "id": "v",
+   "name": "Videos",
+   "sub": "Tap a video to watch it with sound",
+   "type": "videos",
+   "cols": 4
+  },
+  {
+   "id": "m",
+   "name": "Healthcare posts",
+   "sub": "Social content for hospitals, clinics and doctors",
+   "type": "posts",
+   "cols": 4
+  },
+  {
+   "id": "o",
+   "name": "Other posts",
+   "sub": "Events, announcements, hiring and more",
+   "type": "posts",
+   "cols": 4
+  }
+ ]
+}
