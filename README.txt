@@ -8,4 +8,3 @@ THEIVYCUTS website + admin panel (runs on your PC)
 In the admin panel you can upload, hide, show and delete posts (Healthcare / Other) and videos. Changes appear on the website instantly.
 Other devices on your network can open the site with your PC's IP, e.g. http://192.168.1.10:3000
 Keep the whole folder together (public, uploads, data, server.js).
-
